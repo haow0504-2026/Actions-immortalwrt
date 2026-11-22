@@ -18,8 +18,8 @@ env:
 
 on:
   workflow_dispatch:
-  schedule:
-  - cron: 30 2 * * 5
+  # schedule:
+  # - cron: 30 2 * * 5
 
 jobs:
   check:
